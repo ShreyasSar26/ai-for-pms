@@ -190,11 +190,32 @@
     ]
   },
   "live_feed": {
-    "generated_at": "2026-12-05T11:59:07.205Z",
+    "generated_at": "2026-12-06T11:56:40.124Z",
     "sources": [
       "Remotive API",
       "Arbeitnow API"
     ],
-    "jobs": []
+    "jobs": [
+      {
+        "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
+        "company": "Time to hire",
+        "location": "Berlin",
+        "url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+        "source": "Arbeitnow",
+        "posted_date": "2026-12-06",
+        "remote": true,
+        "tags": [
+          "Remote",
+          "Product Management"
+        ],
+        "description": "Projektumfeld Für ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform. Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteilungen und Mitarbeitenden einen effizienten Zugang zu modernen KI-Technologien ermöglicht. Gesucht wird eine Persönlichkeit, die technisches Verständnis mit ausgeprägter Produktmanagementkompetenz verbindet und die Schnittstelle zwischen Business und technischen Umsetzungsteams bildet. Aufgaben und Verantwortlichkeiten Definition einer nachhaltigen Produktstrategie und Roadmap unter Berücksichtigung geschäftlicher Anforderungen, strategischer Unternehmensziele und konkreter Anwenderbedürfnisse Identifikation und Bewertung neuer Use Cases sowie Steuerung des Anforderungsmanagements über verschiedene Geschäftsbereiche, Anwendungen und Schnittstellen hinweg Priorisierung von Features und Entwicklungsmaßnahmen anhand ihres geschäftlichen Mehrwerts Verantwortung für das Product Backlog einschließlich der Formulierung von User Stories und nachvollziehbaren Abnahmekriterien Koordination der agilen Produktentwicklung sowie Planung von Sprints und Releases Enge Abstimmung mit Management, Business Stakeholdern, UX/UI, Entwicklungsteams sowie den Verantwortlichen für Governance und IT-Betrieb Zielgruppengerechte Kommunikation der Produktstrategie und des Entwicklungsfortschritts Monitoring und transparente Darstellung von Nutzungsentwicklung, Business Value und potenziellen Risiken Fachliches Anforderungsprofil Fundierte Berufserfahrung im Product Management oder in der Rolle eines Technical Product Owners Praktische Erfahrung mit KI-Plattformen aus produktstrategischer und funktionaler Perspektive Verständnis moderner KI-Architekturen und Plattformkomponenten, insbesondere RAG, Retrieval, KI-Agenten, Integrationen, Guardrails und Governance Erfahrung in der produktorientierten Entwicklung von Plattformen und Anwendungen, vorzugsweise im KI- oder Datenumfeld Fähigkeit, Produktideen und Anforderungen beispielsweise anhand von Mockups verständlich zu visualisieren Ausgeprägtes Verständnis für Nutzerbedürfnisse, Produktakzeptanz und messbaren geschäftlichen Nutzen Eigenständige, ergebnisorientierte Arbeitsweise sowie Entscheidungsfähigkeit bei komplexen und noch nicht vollständig definierten Anforderungen Erfahrung mit komplexen Enterprise-Strukturen oder regulatorisch geprägten Branchen Kenntnisse im Bereich Solution Architecture sind von Vorteil Eine eigenständige technische Implementierung der KI-Plattformkomponenten ist nicht Bestandteil der Rolle. Technologische Anforderungen Zwingend erforderliche Kenntnisse: Amazon Bedrock Amazon SageMaker Python Wünschenswerte Zusatzkenntnisse: AWS Cloud Services, insbesondere Lambda, S3 und ECS TypeScript Microsoft 365 im Enterprise-Umfeld Sprachkenntnisse Deutsch: verhandlungssicher Englisch: verhandlungssicher Rahmenbedingungen Einsatzmodell: Remote / Homeoffice Beauftragungsart: Externe Projektunterstützung Start: ab Januar/Februar 2037 Find more English Speaking Jobs in Germany on Arbeitnow",
+        "summary": "Projektumfeld Für ein Kundenprojekt innerhalb suchen wir einen erfahrenen Technical Product Owner zur strategischen und operativen Weiterentwicklung einer zentralen KI-Plattform.  Im Mittelpunkt des Vorhabens steht die Bereitstellung einer unternehmensweiten Plattform, die Führungskräften, Fachabteilungen und Mitarbeitenden einen effizienten Zugang zu modernen KI-Technologien ermöglicht.  Gesucht wird eine Persönlichkeit, die technisches Verständnis mit ausgeprägter Produktmanagementkompetenz verbindet und die Schnittstelle zwischen Business und technischen Umsetzungsteams bildet.",
+        "cv_expectations": [
+          "Show product strategy, roadmap ownership, and prioritization outcomes.",
+          "Name the AI/ML systems you shipped and the model, data, or evaluation tradeoffs you owned.",
+          "Demonstrate cross-functional leadership across engineering, design, data, and go-to-market teams."
+        ]
+      }
+    ]
   }
 }
