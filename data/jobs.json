@@ -190,11 +190,32 @@
     ]
   },
   "live_feed": {
-    "generated_at": "2026-12-15T23:09:39.752Z",
+    "generated_at": "2026-12-16T14:25:30.087Z",
     "sources": [
       "Remotive API",
       "Arbeitnow API"
     ],
-    "jobs": []
+    "jobs": [
+      {
+        "title": "Product Owner - Supply Chain",
+        "company": "Teampicnic",
+        "location": "Amsterdam",
+        "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/product-owner-supply-chain-amsterdam-215444",
+        "source": "Arbeitnow",
+        "posted_date": "2026-12-16",
+        "remote": false,
+        "tags": [
+          "Engineering"
+        ],
+        "description": "Only about 1% of our applicants end up in the offer stage. To increase your chances, give yourself a competitive edge and come fully prepared! In a nutshell&nbsp; As a Product Manager at Picnic, you’ll be at the forefront of innovation , tackling complex challenges with fresh, groundbreaking solutions. This role is all about driving impact - you’ll develop product strategies by analyzing data and identifying opportunities&nbsp;that push boundaries and define the way we’re building our supply chain logic. Tricks of the trade Setting new standards: implementing the next generation of purchasing algorithms, last mile logic, warehouse components or onboarding automation Improving the fully automated warehouse: going beyond the business case by designing better strategies and building robust systems (e.g. designing new picking strategies, improving the automated storage system) Innovating across borders: building a new fully automated warehouse in Germany, opening a new warehouse in France or working on a streamlined supply chain across borders? You will deliver impact all over Europe. Building sustainable solutions :&nbsp;launch new initiatives to improve the quality of fresh products like fruits, vegetables and bread during storage and delivery to improve customer satisfaction, and enable us to operate a supply chain where we consider safety first&nbsp; Leading with ambition: Using your relentless determination and grit to take the driver's seat and redefine the puzzle behind a smooth grocery shopping experience Your superpowers Master’s degree in Engineering, Econometrics, Mathematics, Physics or an equivalent quantitative study 2-5 years of work experience in a product-led company, ideally experienced with building supply chain solutions Problem-solving mindset and passion for tackling complex challenges Strong communication skills which allow you to convert abstract plans into concrete actions for your team *Please Note:&nbsp; This is not a one-time hire. We’re hiring for this role throughout the year as part of our ongoing growth and expansion. &nbsp; Picnic Perks&nbsp; 🥗Fresh Lunch, coffee, and snacks&nbsp; Our offices are equipped with fully-fledged coffee bars and a kitchen and chefs. They prepare delicious fresh and warm lunches every day so you can keep your energy up. 🚲Health insurance discount &amp; bike plan We have a partnership with CZ (a health insurance provider). Picnic employees get a discount on CZ insurance packages between 5% and 15%. Furthermore, through our partnership with Lease a Bike, you can rent-to-own a new (e)bike at a discounted rate 🗺️Relocation If you’re moving from another country to join Picnic we make it as smooth as possible for you. We’ll cover your flight costs for you and your partner and kids, your first month's rent and moving costs (up to €2000), and help you with the 30% tax ruling setup and application.&nbsp; 🍎Learning &amp; development&nbsp; You’ll get ample opportunity to work on yourself at Picnic. We offer personal development through internal trainings and more. Interested in improving your mental wellbeing? Through OpenUp you get free access to trained psychologists and many courses.&nbsp; ⛳All the rest&nbsp; At Picnic you get 25 holidays, we cover your travel expenses and offer a pension plan. And your phone and laptop are on us, as well. Find Jobs in Netherlands on Arbeitnow",
+        "summary": "In a nutshell As a Product Manager at Picnic, you’ll be at the forefront of innovation , tackling complex challenges with fresh, groundbreaking solutions.  This role is all about driving impact - you’ll develop product strategies by analyzing data and identifying opportunities that push boundaries and define the way we’re building our supply chain logic.  You will deliver impact all over Europe.",
+        "cv_expectations": [
+          "Quantify products or features launched and their customer or business impact.",
+          "Include metrics, experiments, and evidence used to make product decisions.",
+          "Demonstrate cross-functional leadership across engineering, design, data, and go-to-market teams.",
+          "Show customer discovery and how insights changed product decisions."
+        ]
+      }
+    ]
   }
 }
